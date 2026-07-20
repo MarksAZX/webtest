@@ -1,0 +1,6 @@
+{
+  "name": "CinePlan",
+  "description": "Professional cinematic floor plan and blocking tool for filmmakers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
